@@ -1,0 +1,38 @@
+﻿:root {
+  --primary: #2563eb;
+  --bg: #f8fafc;
+  --text: #1e293b;
+  --border: #e2e8f0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+
+.header { background: white; border-bottom: 1px solid var(--border); padding: 1rem 2rem; }
+.nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; }
+.logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); text-decoration: none; }
+.nav-links { display: flex; gap: 1.5rem; }
+.nav-links a { text-decoration: none; color: var(--text); }
+.nav-links a:hover { color: var(--primary); }
+
+.main-content { flex: 1; max-width: 1200px; margin: 0 auto; padding: 2rem; width: 100%; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+.card { background: white; border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; }
+.card h3 { margin-bottom: 0.5rem; }
+
+.footer { text-align: center; padding: 1.5rem; border-top: 1px solid var(--border); }
+.loading, .error { text-align: center; padding: 2rem; }
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+  .header { padding: 1rem; }
+}
